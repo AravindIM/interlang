@@ -1,6 +1,25 @@
 # Interlang
-
 The language of the lords of system developers!
+
+## Definition
+
+### Variables
+1. Declaration of variables
+```
+    let x: int;
+```
+2. Assignment of variables
+```
+    x = 5;
+```
+3. Declaration of variables with assigment
+```
+    let x: int;
+```
+3. Declaration of multiple variables (Declare x, y, z as int, and a, b, c as char)
+```
+    let x, y, z: int, a, b, c: char;
+```
 
 ## Roadmap
 - [ ] Arithmetic expressions
