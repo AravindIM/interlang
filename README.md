@@ -21,18 +21,18 @@ The language of the lords of system developers!
 5. Boolean: bool
 6. Structured data: type
 7. Pointers:
-- i8.pointer
-- i16.pointer
-- i32.pointer
-- i64.pointer
-- u8.pointer
-- u16.pointer
-- u32.pointer
-- u64.pointer
-- f32.pointer
-- f64.pointer
-- char.pointer
-- bool.pointer
+- i8.addr
+- i16.addr
+- i32.addr
+- i64.addr
+- u8.addr
+- u16.addr
+- u32.addr
+- u64.addr
+- f32.addr
+- f64.addr
+- char.addr
+- bool.addr
 
 ### Variables
 1. Declaration of variables
