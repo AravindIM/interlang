@@ -37,19 +37,19 @@ The language of the lords of system developers!
 ### Variables
 1. Declaration of variables
 ```
-    let x: i32;
+let x: i32;
 ```
 2. Assignment of variables
 ```
-    x = 5;
+x = 5;
 ```
 3. Declaration of variables with assigment
 ```
-    let x: i32;
+let x: i32;
 ```
 3. Declaration of multiple variables (Declare x, y, z as 32 bit integers, and a, b, c as character)
 ```
-    let x, y, z: i32, a, b, c: char;
+let x, y, z: i32, a, b, c: char;
 ```
 
 ### Functions
