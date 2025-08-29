@@ -52,6 +52,19 @@ The language of the lords of system developers!
     let x, y, z: i32, a, b, c: char;
 ```
 
+### Functions
+1. Declaration of function
+```
+let add: func = (a, b) {
+    return a + b;
+}
+```
+2. Calling a function
+```
+add(a, b);
+```
+
+
 ## Roadmap
 - [ ] Arithmetic expressions
 - [ ] Static storage allocation
