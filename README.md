@@ -3,10 +3,41 @@ The language of the lords of system developers!
 
 ## Definition
 
+### Datatypes
+1. Integers:
+- i8
+- i16
+- i32
+- i64
+2. Unsigned integers:
+- u8
+- u16
+- u32
+- u64
+3. Floating point:
+- f32
+- f64
+4. Characters: char
+5. Boolean: bool
+6. Structured data: type
+7. Pointers:
+- i8.pointer
+- i16.pointer
+- i32.pointer
+- i64.pointer
+- u8.pointer
+- u16.pointer
+- u32.pointer
+- u64.pointer
+- f32.pointer
+- f64.pointer
+- char.pointer
+- bool.pointer
+
 ### Variables
 1. Declaration of variables
 ```
-    let x: int;
+    let x: i32;
 ```
 2. Assignment of variables
 ```
@@ -14,11 +45,11 @@ The language of the lords of system developers!
 ```
 3. Declaration of variables with assigment
 ```
-    let x: int;
+    let x: i32;
 ```
-3. Declaration of multiple variables (Declare x, y, z as int, and a, b, c as char)
+3. Declaration of multiple variables (Declare x, y, z as 32 bit integers, and a, b, c as character)
 ```
-    let x, y, z: int, a, b, c: char;
+    let x, y, z: i32, a, b, c: char;
 ```
 
 ## Roadmap
