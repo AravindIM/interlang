@@ -5,39 +5,40 @@ An Intergalactic language to be used as a general purpose language oriented main
 
 ### Datatypes
 1. Integers:
-- i8
-- i16
-- i32
-- i64
+- Int(8)
+- Int(16)
+- Int(32)
+- Int(64)
 2. Unsigned integers:
-- u8
-- u16
-- u32
-- u64
+- Uint(8)
+- Uint(16)
+- Uint(32)
+- Uint(64)
 3. Floating point:
-- f32
-- f64
-4. Characters: char
-5. Boolean: bool
-6. Structured data: type
+- Float(32)
+- Float(64)
+4. Characters: Char
+5. Boolean: Bool
+6. Structured data: Type
 7. Pointers:
-- i8.addr
-- i16.addr
-- i32.addr
-- i64.addr
-- u8.addr
-- u16.addr
-- u32.addr
-- u64.addr
-- f32.addr
-- f64.addr
-- char.addr
-- bool.addr
+- Int(8).Pointer
+- Int(16).Pointer
+- Int(32).Pointer
+- Int(64).Pointer
+- Uint(8).Pointer
+- Uint(16).Pointer
+- Uint(32).Pointer
+- Uint(64).Pointer
+- Float(32).Pointer
+- Float(64).Pointer
+- Char.Pointer
+- Bool.Pointer
+- Type.Pointer
 
 ### Variables
 1. Declaration of variables
 ```
-let x: i32;
+let x: Int(32);
 ```
 2. Assignment of variables
 ```
@@ -45,17 +46,17 @@ x = 5;
 ```
 3. Declaration of variables with assigment
 ```
-let x: i32;
+let x: Int(32);
 ```
 3. Declaration of multiple variables (Declare x, y, z as 32 bit integers, and a, b, c as character)
 ```
-let x, y, z: i32, a, b, c: char;
+let x, y, z: Int(32), a, b, c: char;
 ```
 
 ### Functions
 1. Declaration of function
 ```
-let add: (a: i32, b: i32) -> i32 = a + b;
+let add: (a: Int(32), b: Int(32)) -> Int(32) = a + b;
 ```
 2. Calling a function
 ```
