@@ -55,13 +55,11 @@ let x, y, z: i32, a, b, c: char;
 ### Functions
 1. Declaration of function
 ```
-let add: func = (a, b) {
-    return a + b;
-}
+let add: (a: i32, b: i32) -> i32 = a + b;
 ```
 2. Calling a function
 ```
-add(a, b);
+add(1, 3);
 ```
 
 
