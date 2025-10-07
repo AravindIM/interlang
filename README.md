@@ -99,13 +99,13 @@ let I32: x, y, z;
 let Ch: a, b, c;
 ```
 5. Arithmetic
-With the variable name being unique
+- With the variable name being unique
 ```
 let I32: x, y;
 y = 4;
 x = y + 5;
 ```
-With two variables having same name but different types
+- With two variables having same name but different types
 ```
 let I32: x;
 let F32: x;
