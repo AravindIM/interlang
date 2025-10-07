@@ -49,7 +49,7 @@ An Interdimensional language to be used as a general purpose language oriented m
 - PCh
 - PBl
 - PTypeNameHere
-9. Constant Pointers:
+10. Constant Pointers:
 - CPI8
 - CPI16
 - CPI32
@@ -63,7 +63,7 @@ An Interdimensional language to be used as a general purpose language oriented m
 - CPCh
 - CPB
 - CPTypeNameHere
-10. Pointer to Constants:
+11. Pointer to Constants:
 - PCI8
 - PCI16
 - PCI32
@@ -93,22 +93,17 @@ x = 5
 ```
 let I32.x = 5;
 ```
-4. Declaration of multiple variables (Declare x, y, z as 32 bit integers, and a, b, c as character)
-```
-let I32: x, y, z;
-let Ch: a, b, c;
-```
-5. Arithmetic
+4. Arithmetic
 - With the variable name being unique
 ```
-let I32: x, y;
+let I32.x, I32.y;
 y = 4;
 x = y + 5;
 ```
 - With two variables having same name but different types
 ```
-let I32: x;
-let F32: x;
+let I32.x;
+let F32.x;
 I32.x = 4;
 F32.x = I32.x + 5;
 ```
