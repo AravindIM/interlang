@@ -18,7 +18,7 @@ An Interdimensional language to be used as a general purpose language oriented m
 - F32
 - F64
 4. Characters: Ch
-5. Bool: B
+5. Bool: Bl
 6. Structured data - Type: TypeNameHere
 7. Functions: Fn
 8. Constants:
@@ -47,7 +47,7 @@ An Interdimensional language to be used as a general purpose language oriented m
 - PF32
 - PF64
 - PCh
-- PB
+- PBl
 - PTypeNameHere
 9. Constant Pointers:
 - CPI8
