@@ -1,5 +1,5 @@
 # Interlang
-An Intergalactic language to be used as a general purpose language oriented mainly for system programming but can be used for any of your usual programming needs!
+An Interdimensional language to be used as a general purpose language oriented mainly for system programming but can be used for any of your usual programming needs!
 
 ## Definition
 
